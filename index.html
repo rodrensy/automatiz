@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JL Maderas | Equipamiento rural</title>
+  <meta name="description" content="JL Maderas: equipamiento rural en madera para campos. Mangas, cepos, tranqueras y comederos. Consultá por WhatsApp." />
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root{
+      --bg:#0b1512;
+      --card:#0f1f1a;
+      --text:#e8f3ee;
+      --muted:#b6c9c0;
+      --brand:#41d17a;
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: radial-gradient(1200px 700px at 20% 0%, rgba(65,209,122,.18), transparent 60%),
+                  radial-gradient(900px 600px at 80% 10%, rgba(65,209,122,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 18px 80px;}
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:14px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px; text-decoration:none;
+    }
+    .logo{
+      width:44px; height:44px; border-radius:50%;
+      object-fit:cover; border:1px solid var(--line);
+      background:#0b1512;
+    }
+    .brand h1{font-size:16px; margin:0; letter-spacing:.5px}
+    .brand small{display:block; color:var(--muted); font-size:12px; margin-top:2px}
+    .btns{display:flex; gap:10px; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 14px; border-radius:999px; border:1px solid var(--line);
+      background:rgba(255,255,255,.04); text-decoration:none;
+      font-weight:600; font-size:14px;
+    }
+    .btn.primary{
+      border-color: rgba(65,209,122,.45);
+      background: linear-gradient(180deg, rgba(65,209,122,.25), rgba(65,209,122,.12));
+    }
+    .hero{
+      margin-top:18px;
+      display:grid; grid-template-columns: 1.05fr .95fr; gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .heroLeft{padding:22px}
+    .kicker{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(65,209,122,.35);
+      background: rgba(65,209,122,.10);
+      color: var(--text);
+      font-weight:700; font-size:12px;
+      letter-spacing:.3px;
+    }
+    .hero h2{margin:14px 0 8px; font-size:36px; line-height:1.12}
+    .hero p{margin:0 0 16px; color:var(--muted); font-size:16px; max-width:58ch}
+    .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .chip{
+      padding:8px 10px; border-radius:999px; border:1px solid var(--line);
+      background: rgba(0,0,0,.18); color: var(--text); font-size:13px; font-weight:600;
+    }
+    .heroRight{
+      display:grid; grid-template-rows: 1fr auto;
+    }
+    .gallery{
+      display:grid; grid-template-columns:1fr; gap:12px; padding:12px;
+    }
+    .img{
+      width:100%; height:280px; border-radius:14px; object-fit:cover;
+      border:1px solid var(--line);
+      background:#0a120f;
+    }
+    @media (max-width:900px){ .img{height:240px} }
+    .info{
+      padding:16px 18px; border-top:1px solid var(--line);
+      display:grid; gap:8px; color:var(--muted); font-size:14px;
+    }
+    .grid{
+      margin-top:18px;
+      display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px;
+    }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+    .box{padding:18px}
+    .box h3{margin:0 0 6px; font-size:18px}
+    .box p{margin:0; color:var(--muted)}
+    .list{margin:10px 0 0; padding:0 0 0 16px; color:var(--muted)}
+    .sectionTitle{
+      margin:26px 0 10px; font-size:18px; color:var(--text);
+      display:flex; align-items:center; gap:10px;
+    }
+    .sectionTitle:before{
+      content:""; width:10px; height:10px; border-radius:50%;
+      background: var(--brand);
+      box-shadow: 0 0 0 6px rgba(65,209,122,.16);
+    }
+    .contact{
+      display:grid; grid-template-columns: 1.2fr .8fr; gap:14px;
+      margin-top:12px;
+    }
+    @media (max-width:900px){ .contact{grid-template-columns:1fr} }
+    .contact .box p{margin-bottom:10px}
+    .field{
+      padding:10px 12px; border-radius:12px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+      color: var(--muted);
+      font-size:14px;
+      margin-top:10px;
+    }
+    .footer{
+      margin-top:28px;
+      color:rgba(255,255,255,.55);
+      font-size:12px;
+      display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    }
+    .waFloat{
+      position:fixed; right:18px; bottom:18px;
+      z-index:10;
+      text-decoration:none;
+      padding:12px 14px;
+      border-radius:999px;
+      background: rgba(65,209,122,.18);
+      border:1px solid rgba(65,209,122,.40);
+      backdrop-filter: blur(8px);
+      display:inline-flex; gap:10px; align-items:center;
+      box-shadow: var(--shadow);
+      font-weight:800;
+    }
+    .waDot{
+      width:10px; height:10px; border-radius:50%;
+      background: var(--brand);
+      box-shadow: 0 0 0 6px rgba(65,209,122,.20);
+    }
+  </style>
+
+  <!-- Datos estructurados (ayuda a confianza/SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "JL Maderas",
+    "description": "Equipamiento rural en madera para campos: mangas, cepos, tranqueras y comederos.",
+    "telephone": "+54 9 353 000-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Completar calle y número",
+      "addressLocality": "Córdoba",
+      "addressCountry": "AR"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#">
+        <!-- Reemplazá el src por tu logo final si lo subís a tu hosting -->
+        <img class="logo" src="logo.png" alt="Logo JL Maderas" />
+        <div>
+          <h1>JL MADERAS</h1>
+          <small>🌱 Equipamiento rural • Trabajos en madera para campos</small>
+        </div>
+      </a>
+
+      <div class="btns">
+        <!-- Reemplazá el teléfono -->
+        <a class="btn primary" href="https://wa.me/5493535087947?text=Hola%20JL%20Maderas%2C%20quiero%20consultar%20por%20equipamiento%20rural." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="#productos">Productos</a>
+        <a class="btn" href="#contacto">Contacto</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="card heroLeft">
+        <div class="kicker">🐄 Equipamiento rural</div>
+        <h2>Trabajos en madera para el campo, hechos para durar.</h2>
+        <p>
+          Fabricación y armado de <b>mangas</b>, <b>cepos</b>, <b>tranqueras</b> y <b>comederos</b>.
+          Pedinos presupuesto y te asesoramos según tu necesidad.
+        </p>
+
+        <div class="chips">
+          <div class="chip">✅ Fabricación a medida</div>
+          <div class="chip">🪵 Madera tratada / selección</div>
+          <div class="chip">🚚 Coordinamos entrega</div>
+          <div class="chip">📍 Córdoba, Argentina</div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" href="https://wa.me/5493535087947?text=Hola%20JL%20Maderas%2C%20quiero%20presupuesto%20por%20mangas%2Fcepos%2Ftranqueras%2Fcomederos." target="_blank" rel="noopener">Pedir presupuesto</a>
+          <a class="btn" href="#galeria">Ver fotos</a>
+        </div>
+      </div>
+
+      <div class="card heroRight" id="galeria">
+        <div class="gallery">
+          <!-- Reemplazá estas imágenes por tus archivos reales en tu hosting -->
+          <img class="img" src="foto-1.jpg" alt="Equipamiento rural en madera - JL Maderas" />
+          <img class="img" src="foto-2.jpg" alt="Comederos y estructuras - JL Maderas" />
+          <img class="img" src="foto-3.jpg" alt="Estructuras metálicas y rurales - JL Maderas" />
+        </div>
+        <div class="info">
+          <div><b>Productos:</b> Mangas • Cepos • Tranqueras • Comederos</div>
+          <div><b>Consultas:</b> WhatsApp / llamada</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sectionTitle" id="productos">Qué hacemos</div>
+    <div class="grid">
+      <div class="card box">
+        <h3>🪵 Mangas</h3>
+        <p>Estructuras resistentes para manejo de hacienda, armadas según medidas del campo.</p>
+        <ul class="list">
+          <li>Diseño a medida</li>
+          <li>Refuerzos y herrajes</li>
+          <li>Asesoramiento</li>
+        </ul>
+      </div>
+      <div class="card box">
+        <h3>🐄 Cepos</h3>
+        <p>Soluciones seguras para trabajo con animales, priorizando robustez y practicidad.</p>
+        <ul class="list">
+          <li>Construcción fuerte</li>
+          <li>Terminaciones prolijas</li>
+          <li>Opciones de montaje</li>
+        </ul>
+      </div>
+      <div class="card box">
+        <h3>🚪 Tranqueras y comederos</h3>
+        <p>Fabricación de tranqueras y comederos para distintos usos y tamaños.</p>
+        <ul class="list">
+          <li>Medidas personalizadas</li>
+          <li>Materiales seleccionados</li>
+          <li>Envíos a coordinar</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sectionTitle" id="contacto">Contacto</div>
+    <div class="contact">
+      <div class="card box">
+        <h3>📩 Pedí tu presupuesto</h3>
+        <p>
+          Contanos qué necesitás (medidas, cantidad y localidad) y te respondemos a la brevedad.
+        </p>
+
+        <div class="field"><b>WhatsApp:</b> +54 353 508-7947 </div>
+        <div class="field"><b>Email:</b> ferreteriagiugge@ucachanet.com.ar</div>
+        <div class="field"><b>Zona:</b> Córdoba, Argentina (ajustar)</div>
+
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" href="https://wa.me/5493535087947?text=Hola%20JL%20Maderas%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn" href="mailto:ferreteriagiugge@ucachanet.com.ar">Enviar email</a>
+        </div>
+      </div>
+
+      <div class="card box">
+        <h3>🕒 Horarios</h3>
+        <p>Podés dejar mensaje y respondemos apenas podamos.</p>
+        <div class="field"><b>Lun a Sáb:</b> 08:00 a 19:00</div>
+        <div class="field"><b>Domingos:</b> consultas por WhatsApp</div>
+
+        <h3 style="margin-top:14px;">✅ Datos para Meta</h3>
+        <p style="color:var(--muted);">
+          Para verificación, asegurate de completar estos datos con los reales:
+        </p>
+        <ul class="list">
+          <li>Nombre legal (igual al Business Manager)</li>
+          <li>Dirección real</li>
+          <li>Teléfono real</li>
+          <li>Dominio propio activo</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>© <span id="y"></span> JL Maderas — Equipamiento rural</div>
+      <div><a href="#" style="color:rgba(255,255,255,.7)">Política de privacidad</a> • <a href="#" style="color:rgba(255,255,255,.7)">Términos</a></div>
+    </div>
+  </div>
+
+  <a class="waFloat" href="https://wa.me/5493535087947?text=Hola%20JL%20Maderas%2C%20quiero%20consultar%20por%20equipamiento%20rural." target="_blank" rel="noopener">
+    <span class="waDot"></span> Consultar por WhatsApp
+  </a>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
